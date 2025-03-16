@@ -1,0 +1,1 @@
+reflexionen sobre la importancia del respeto a las normas y diseñen estrategias para mejorar su cumplimiento en la escuela y la comunidad. 
